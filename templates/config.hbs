@@ -1,0 +1,60 @@
+<div class="cfx-config">
+  <div class="cfx-intro">
+    <p>{{{localize "CPR_FX.menu.intro"}}}</p>
+    {{#unless hasSequencer}}
+    <p class="cfx-warn"><i class="fa-solid fa-triangle-exclamation"></i> {{localize "CPR_FX.menu.sequencerMissing"}}</p>
+    {{/unless}}
+  </div>
+
+  <div class="cfx-scroll">
+    {{#each groups}}
+    <section class="cfx-group">
+      <h3 class="cfx-group-title">{{label}}</h3>
+      <div class="cfx-table-head">
+        <span></span>
+        <span>{{localize "CPR_FX.menu.colPreset"}}</span>
+        <span>{{localize "CPR_FX.menu.colAnimation"}}</span>
+        <span>{{localize "CPR_FX.menu.colSound"}}</span>
+        <span>{{localize "CPR_FX.menu.colActions"}}</span>
+      </div>
+      {{#each rows}}
+      <div class="cfx-row" data-preset="{{id}}">
+        <input type="checkbox" name="preset.{{id}}.enabled" {{checked enabled}} />
+        <span class="cfx-label">{{label}}</span>
+        <div class="cfx-input-group">
+          <input type="text" name="preset.{{id}}.animation" value="{{animation}}" />
+        </div>
+        <div class="cfx-input-group">
+          <input type="text" name="preset.{{id}}.sound" value="{{sound}}" />
+          <button type="button" class="cfx-icon-btn" data-action="browseSound" data-preset="{{id}}"
+                  title="{{localize 'CPR_FX.menu.browseSound'}}">
+            <i class="fa-solid fa-folder-open"></i>
+          </button>
+        </div>
+        <div class="cfx-row-actions">
+          <button type="button" class="cfx-test-btn" data-action="testPreset" data-preset="{{id}}">
+            <i class="fa-solid fa-play"></i> {{localize "CPR_FX.menu.test"}}
+          </button>
+        </div>
+      </div>
+      {{/each}}
+    </section>
+    {{/each}}
+  </div>
+
+  <footer class="cfx-footer">
+    <div class="cfx-footer-left">
+      {{#if hasSequencerViewer}}
+      <button type="button" class="cfx-secondary-btn" data-action="openSequencerDb">
+        <i class="fa-solid fa-database"></i> {{localize "CPR_FX.menu.openSequencerDb"}}
+      </button>
+      {{/if}}
+      <button type="button" class="cfx-secondary-btn" data-action="resetDefaults">
+        <i class="fa-solid fa-rotate-left"></i> {{localize "CPR_FX.menu.resetDefaults"}}
+      </button>
+    </div>
+    <button type="submit" class="cfx-save-btn">
+      <i class="fa-solid fa-floppy-disk"></i> {{localize "CPR_FX.menu.save"}}
+    </button>
+  </footer>
+</div>

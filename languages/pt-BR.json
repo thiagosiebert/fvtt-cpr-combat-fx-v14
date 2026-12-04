@@ -1,0 +1,96 @@
+{
+  "CPR_FX": {
+    "title": "Combat FX & Sons — Cyberpunk RED",
+    "menu": {
+      "name": "Configurar Animações e Sons",
+      "label": "Abrir Painel Combat FX",
+      "hint": "Personalize caminhos JB2A/Sequencer, arquivos de áudio e teste os efeitos ao vivo no mapa.",
+      "title": "Combat FX & Sons — Personalização (Sequencer + JB2A)",
+      "intro": "Cada categoria abaixo usa caminhos oficiais do <strong>JB2A Patreon</strong> (com fallback automático para JB2A Free) e efeitos sonoros integrados. Você pode trocar qualquer animação ou áudio e clicar em <strong>Testar</strong> (selecione 1 token e marque 1 alvo no mapa para ver a trajetória completa).",
+      "groupRanged": "Armas de Fogo, Energia & Explosivos",
+      "groupMelee": "Armas Brancas, Cibernéticas & Artes Marciais",
+      "groupImpacts": "Impactos, Armadura, Críticos & Rede",
+      "colPreset": "Categoria",
+      "colAnimation": "Animação (JB2A / Sequencer / WebM)",
+      "colSound": "Arquivo de Áudio (WAV / OGG / MP3)",
+      "colActions": "Ações",
+      "browseSound": "Escolher arquivo de áudio",
+      "openSequencerDb": "Abrir Sequencer Database Viewer",
+      "test": "Testar",
+      "resetDefaults": "Restaurar Padrões",
+      "save": "Salvar Alterações",
+      "saved": "Configurações do Combat FX salvas com sucesso.",
+      "resetDone": "Padrões originais do Combat FX restaurados.",
+      "testSoundOnly": "Som testado! Para visualizar também a animação no mapa, selecione um token atacante e marque um alvo (tecla T).",
+      "sequencerMissing": "O módulo Sequencer não está ativo neste mundo. Os sons continuam funcionando via áudio nativo do Foundry."
+    },
+    "settings": {
+      "enabled": {
+        "name": "Ativar Combat FX & Sons",
+        "hint": "Liga ou desliga todos os efeitos visuais e sonoros de combate deste módulo."
+      },
+      "enableAnimations": {
+        "name": "Ativar Animações (Sequencer + JB2A)",
+        "hint": "Dispara efeitos visuais no mapa via Sequencer e JB2A ao atacar, aplicar dano ou rolar críticos."
+      },
+      "enableSounds": {
+        "name": "Ativar Efeitos Sonoros",
+        "hint": "Reproduz efeitos sonoros sincronizados para disparos, rajadas, explosões, golpes, críticos e ricochetes."
+      },
+      "volume": {
+        "name": "Volume dos Efeitos Sonoros",
+        "hint": "Volume global dos sons de combate reproduzidos pelo módulo (0.0 = mudo, 1.0 = máximo)."
+      },
+      "effectScale": {
+        "name": "Escala das Animações",
+        "hint": "Multiplica o tamanho das animações visuais no mapa (1.0 é o padrão)."
+      },
+      "enableCameraShake": {
+        "name": "Tremor de Câmera em Explosões e Críticos",
+        "hint": "Aplica um leve tremor cinematográfico no mapa durante explosões de granadas/foguetes e lesões críticas."
+      },
+      "playOnDamageApplied": {
+        "name": "Efeito ao Aplicar Dano (Sangue / Ricochete)",
+        "hint": "Exibe respingo de impacto quando o dano penetra a armadura ou faísca metálica de ricochete quando a armadura bloqueia todo o dano."
+      },
+      "playOnCrit": {
+        "name": "Destaque em Críticos (10 no d10 / Lesão Crítica)",
+        "hint": "Adiciona som dramático e impacto carmesim extra em sucessos críticos e lesões críticas."
+      },
+      "playOnFumble": {
+        "name": "Som de Falha Crítica / Arma Travada (1 no d10)",
+        "hint": "Reproduz um clique metálico e pequena faísca no atacante quando rola 1 natural no ataque."
+      },
+      "rollDelayMs": {
+        "name": "Atraso após Rolagem (ms)",
+        "hint": "Atraso opcional em milissegundos antes de disparar o efeito (ex.: 450 ms para sincronizar com o Dice So Nice!)."
+      }
+    },
+    "presets": {
+      "pistol": "Pistola (Média / Pesada)",
+      "heavyPistol": "Pistola Muito Pesada / Revólver Pesado",
+      "rifle": "Fuzil de Assalto / Submetralhadora (Tiro Único)",
+      "autofire": "Fogo Automático / Fogo Supressivo (Rajada)",
+      "shotgun": "Espingarda (Disparo em Leque)",
+      "sniper": "Fuzil de Precisão (Sniper)",
+      "grenade": "Lança-Granadas / Granada Arremessada",
+      "rocket": "Lança-Foguetes / Míssil",
+      "bow": "Arcos e Bestas",
+      "laser": "Arma Laser / Railgun / Plasma",
+      "electric": "Choque / Taser / PEM / Micro-ondas",
+      "flamethrower": "Lança-Chamas / Incendiária",
+      "lightMelee": "Arma Branca Leve (Faca / Adaga)",
+      "heavyMelee": "Arma Branca Média / Pesada / Katana",
+      "thermalBlade": "Lâmina Térmica / Monofio / Kendachi",
+      "cyberClaws": "Garras Cibernéticas (Wolvers / Rippers / Louva-a-Deus)",
+      "unarmed": "Desarmado (Soco / Chute)",
+      "martialArts": "Artes Marciais (Sequência de Golpes)",
+      "thrown": "Arma de Arremesso",
+      "hitFlesh": "Dano Aplicado (Impacto / Sangue)",
+      "armorRicochet": "Armadura Bloqueou o Dano (Ricochete)",
+      "critHit": "Acerto Crítico / Lesão Crítica",
+      "jamClick": "Falha Crítica / Arma Travou (1 no d10)",
+      "netAttack": "Ataque de Programa (Netrunning)"
+    }
+  }
+}

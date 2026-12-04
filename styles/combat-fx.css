@@ -1,0 +1,208 @@
+/* ==========================================================================
+   Combat FX & Sons — Cyberpunk RED (ApplicationV2 Configurator)
+   ========================================================================== */
+
+#cpr-combat-fx-config .window-content {
+  background: linear-gradient(180deg, #1a1c22 0%, #101216 100%);
+  color: #e6e8ee;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.cfx-config {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+  min-height: 0;
+  font-family: "Jost", "Signika", sans-serif;
+}
+
+.cfx-intro {
+  background: rgba(230, 69, 57, 0.08);
+  border: 1px solid rgba(230, 69, 57, 0.35);
+  border-left: 3px solid #e64539;
+  padding: 10px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.cfx-intro p {
+  margin: 0;
+}
+
+.cfx-warn {
+  margin-top: 6px !important;
+  color: #f5d647;
+  font-weight: 600;
+}
+
+.cfx-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cfx-group {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+.cfx-group-title {
+  margin: 0 0 8px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid rgba(230, 69, 57, 0.45);
+  color: #e64539;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.cfx-table-head,
+.cfx-row {
+  display: grid;
+  grid-template-columns: 24px 210px 1fr 1fr 90px;
+  align-items: center;
+  gap: 8px;
+}
+
+.cfx-table-head {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #9aa0ae;
+  padding: 0 0 6px;
+}
+
+.cfx-row {
+  padding: 4px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.cfx-row input[type="checkbox"] {
+  accent-color: #e64539;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.cfx-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #f0f2f7;
+}
+
+.cfx-input-group {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.cfx-input-group input[type="text"] {
+  flex: 1;
+  min-width: 0;
+  height: 28px;
+  padding: 2px 8px;
+  background: rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 4px;
+  color: #e6e8ee;
+  font-size: 12px;
+  font-family: monospace;
+}
+
+.cfx-input-group input[type="text"]:focus {
+  border-color: #29e5f5;
+  outline: none;
+}
+
+.cfx-icon-btn,
+.cfx-test-btn,
+.cfx-secondary-btn,
+.cfx-save-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.15s ease;
+  width: auto;
+}
+
+.cfx-icon-btn {
+  height: 28px;
+  padding: 0 8px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  color: #e6e8ee;
+}
+
+.cfx-icon-btn:hover {
+  border-color: #29e5f5;
+  color: #29e5f5;
+}
+
+.cfx-test-btn {
+  height: 28px;
+  padding: 0 10px;
+  background: rgba(41, 229, 245, 0.12);
+  border: 1px solid rgba(41, 229, 245, 0.45);
+  color: #29e5f5;
+}
+
+.cfx-test-btn:hover {
+  background: rgba(41, 229, 245, 0.25);
+  color: #ffffff;
+}
+
+.cfx-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.cfx-footer-left {
+  display: flex;
+  gap: 8px;
+}
+
+.cfx-secondary-btn {
+  height: 34px;
+  padding: 0 14px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #e6e8ee;
+}
+
+.cfx-secondary-btn:hover {
+  border-color: #e64539;
+  color: #ffffff;
+}
+
+.cfx-save-btn {
+  height: 34px;
+  padding: 0 20px;
+  background: #e64539;
+  border: 1px solid #c7352b;
+  color: #ffffff;
+}
+
+.cfx-save-btn:hover {
+  background: #ff5649;
+}

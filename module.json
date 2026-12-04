@@ -1,0 +1,62 @@
+{
+  "id": "cpr-combat-fx",
+  "title": "Combat FX & Sons — Cyberpunk RED (Sequencer + JB2A / v14 / pt-BR)",
+  "description": "Dispara automaticamente animações visuais (Sequencer + JB2A Patreon/Free) e efeitos sonoros táticos nas rolagens de ataque, fogo automático, explosões, corpo a corpo, dano aplicado, ricochete de armadura, críticos e Netrunning do Cyberpunk RED no Foundry VTT v14.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "Thiago Siebert",
+      "url": "https://github.com/thiagosiebert",
+      "flags": {}
+    }
+  ],
+  "compatibility": {
+    "minimum": "12",
+    "verified": "14",
+    "maximum": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "cyberpunk-red-core",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.90.0",
+          "verified": "1.0.4"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "sequencer",
+        "type": "module",
+        "compatibility": {}
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/combat-fx.css"
+  ],
+  "languages": [
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "languages/pt-BR.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "languages/en.json"
+    }
+  ],
+  "url": "https://github.com/thiagosiebert/fvtt-cpr-combat-fx-v14",
+  "manifest": "https://github.com/thiagosiebert/fvtt-cpr-combat-fx-v14/releases/latest/download/module.json",
+  "download": "https://github.com/thiagosiebert/fvtt-cpr-combat-fx-v14/releases/download/v1.0.0/module.zip",
+  "readme": "https://raw.githubusercontent.com/thiagosiebert/fvtt-cpr-combat-fx-v14/main/README.md",
+  "changelog": "https://raw.githubusercontent.com/thiagosiebert/fvtt-cpr-combat-fx-v14/main/CHANGELOG.md",
+  "bugs": "https://github.com/thiagosiebert/fvtt-cpr-combat-fx-v14/issues",
+  "license": "MIT"
+}

@@ -1,0 +1,96 @@
+{
+  "CPR_FX": {
+    "title": "Combat FX & Sounds — Cyberpunk RED",
+    "menu": {
+      "name": "Configure Animations & Sounds",
+      "label": "Open Combat FX Panel",
+      "hint": "Customize JB2A/Sequencer animation paths, audio files, and test effects live on the canvas.",
+      "title": "Combat FX & Sounds — Customization (Sequencer + JB2A)",
+      "intro": "Each category below uses verified <strong>JB2A Patreon</strong> database paths (with automatic JB2A Free fallback) and bundled combat sound effects. You can customize any animation or sound and click <strong>Test</strong> (select 1 token and target 1 token on the map to preview full trajectories).",
+      "groupRanged": "Firearms, Energy & Explosives",
+      "groupMelee": "Melee, Cyberweapons & Martial Arts",
+      "groupImpacts": "Impacts, Armor, Criticals & Netrunning",
+      "colPreset": "Category",
+      "colAnimation": "Animation (JB2A / Sequencer / WebM)",
+      "colSound": "Audio File (WAV / OGG / MP3)",
+      "colActions": "Actions",
+      "browseSound": "Choose audio file",
+      "openSequencerDb": "Open Sequencer Database Viewer",
+      "test": "Test",
+      "resetDefaults": "Reset Defaults",
+      "save": "Save Changes",
+      "saved": "Combat FX settings saved successfully.",
+      "resetDone": "Default Combat FX presets restored.",
+      "testSoundOnly": "Sound tested! To preview the visual animation on the canvas as well, select an attacker token and target another token (T key).",
+      "sequencerMissing": "Sequencer module is not active in this world. Sound effects still play via Foundry native audio."
+    },
+    "settings": {
+      "enabled": {
+        "name": "Enable Combat FX & Sounds",
+        "hint": "Master toggle for all visual and audio combat effects from this module."
+      },
+      "enableAnimations": {
+        "name": "Enable Animations (Sequencer + JB2A)",
+        "hint": "Plays visual canvas effects via Sequencer and JB2A on attacks, damage application, and criticals."
+      },
+      "enableSounds": {
+        "name": "Enable Sound Effects",
+        "hint": "Plays synchronized sound effects for gunfire, bursts, explosions, melee strikes, criticals, and ricochets."
+      },
+      "volume": {
+        "name": "Sound Effects Volume",
+        "hint": "Global volume for combat sound effects played by this module (0.0 = mute, 1.0 = max)."
+      },
+      "effectScale": {
+        "name": "Animation Scale",
+        "hint": "Multiplies the size of visual animations on the canvas (1.0 is default)."
+      },
+      "enableCameraShake": {
+        "name": "Camera Shake on Explosions & Criticals",
+        "hint": "Applies a subtle cinematic camera shake on grenade/rocket explosions and critical injuries."
+      },
+      "playOnDamageApplied": {
+        "name": "FX on Damage Applied (Blood / Ricochet)",
+        "hint": "Plays a blood impact splash when damage penetrates armor, or a metallic ricochet spark when armor stops all damage."
+      },
+      "playOnCrit": {
+        "name": "Highlight Criticals (Natural 10 / Critical Injury)",
+        "hint": "Adds a dramatic audio sting and crimson burst on critical hits and critical injuries."
+      },
+      "playOnFumble": {
+        "name": "Critical Fumble / Jam Sound (Natural 1)",
+        "hint": "Plays a metallic click and small spark on the attacker on a natural 1 attack roll."
+      },
+      "rollDelayMs": {
+        "name": "Post-Roll Delay (ms)",
+        "hint": "Optional delay in milliseconds before triggering FX (e.g., 450 ms to sync with Dice So Nice!)."
+      }
+    },
+    "presets": {
+      "pistol": "Pistol (Medium / Heavy)",
+      "heavyPistol": "Very Heavy Pistol / Heavy Revolver",
+      "rifle": "Assault Rifle / SMG (Single Shot)",
+      "autofire": "Autofire / Suppressive Fire (Burst)",
+      "shotgun": "Shotgun (Spread Blast)",
+      "sniper": "Sniper Rifle",
+      "grenade": "Grenade Launcher / Thrown Grenade",
+      "rocket": "Rocket / Missile Launcher",
+      "bow": "Bows & Crossbows",
+      "laser": "Laser / Railgun / Plasma Weapon",
+      "electric": "Stun / Taser / EMP / Microwaver",
+      "flamethrower": "Flamethrower / Incendiary",
+      "lightMelee": "Light Melee Weapon (Knife / Dagger)",
+      "heavyMelee": "Medium / Heavy Melee / Katana",
+      "thermalBlade": "Thermal Blade / Monowire / Kendachi",
+      "cyberClaws": "Cyberware Claws (Wolvers / Rippers / Mantis)",
+      "unarmed": "Unarmed (Punch / Kick)",
+      "martialArts": "Martial Arts (Flurry of Blows)",
+      "thrown": "Thrown Weapon",
+      "hitFlesh": "Damage Applied (Impact / Blood)",
+      "armorRicochet": "Armor Blocked Damage (Ricochet)",
+      "critHit": "Critical Hit / Critical Injury",
+      "jamClick": "Critical Fumble / Jam (Natural 1)",
+      "netAttack": "Program Attack (Netrunning)"
+    }
+  }
+}
